@@ -1,3 +1,5 @@
+> **Moved to the Trial Biostatistics Toolkit.** The maintained source, guided browser apps for users’ own CSV data, documentation and QC now live in [biometrics-ai-portfolio/ecrf_pipeline](https://github.com/patrickiben/biometrics-ai-portfolio/tree/main/ecrf_pipeline). [Open the apps](https://patrickiben.github.io/biometrics-ai-portfolio/ecrf_pipeline/docs/). This repository retains the original history and Apache-2.0 license; its public pages redirect to the toolkit. The instructions below describe the retained original implementation.
+
 # eCRF pipeline apps: Coding QC assist, De-identification review assist, Participant risk screening, Central statistical monitoring
 
 [![QC](https://github.com/patrickiben/ecrf-pipeline-apps/actions/workflows/qc.yml/badge.svg)](https://github.com/patrickiben/ecrf-pipeline-apps/actions/workflows/qc.yml)

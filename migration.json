@@ -1,0 +1,18 @@
+{
+  "canonical_repository": "patrickiben/biometrics-ai-portfolio",
+  "canonical_source": "ecrf_pipeline",
+  "imported_commit": "d39327253b16240effab4325360ff402c9982bcd",
+  "canonical_base": "https://patrickiben.github.io/biometrics-ai-portfolio/ecrf_pipeline/docs/",
+  "routes": {
+    "evaluation.html": "evaluation.html",
+    "index.html": "",
+    "404.html": "",
+    "case-study.html": "case-study.html",
+    "deck_b_implementation_walkthrough.html": "case-study.html",
+    "deck_a_four_tier_pipeline.html": "case-study.html",
+    "app/anomaly.html": "app/anomaly.html",
+    "app/meddra.html": "app/meddra.html",
+    "app/phi.html": "app/phi.html",
+    "app/risk.html": "app/risk.html"
+  }
+}
