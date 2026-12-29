@@ -1,17 +1,20 @@
-> **Moved to the Trial Biostatistics Toolkit.** The maintained source, guided browser apps for users’ own CSV data, documentation and QC now live in [biometrics-ai-portfolio/ecrf_pipeline](https://github.com/patrickiben/biometrics-ai-portfolio/tree/main/ecrf_pipeline). [Open the apps](https://patrickiben.github.io/biometrics-ai-portfolio/ecrf_pipeline/docs/). This repository retains the original history and Apache-2.0 license; its public pages redirect to the toolkit. The instructions below describe the retained original implementation.
+> **Archived.** The four apps have moved to the Trial Biostatistics Toolkit. [Open the current browser workspace](https://patrickiben.github.io/biometrics-ai-portfolio/ecrf_pipeline/docs/) to review your own CSV files, [read the migration guide](https://github.com/patrickiben/biometrics-ai-portfolio/blob/main/ecrf_pipeline/MIGRATION.md) or [browse the maintained source and QC](https://github.com/patrickiben/biometrics-ai-portfolio/tree/main/ecrf_pipeline). This repository preserves the original programs, history and Apache-2.0 license.
 
 # eCRF pipeline apps: Coding QC assist, De-identification review assist, Participant risk screening, Central statistical monitoring
 
 [![QC](https://github.com/patrickiben/ecrf-pipeline-apps/actions/workflows/qc.yml/badge.svg)](https://github.com/patrickiben/ecrf-pipeline-apps/actions/workflows/qc.yml)
 
-**New here?** Start with the [User Guide](USER_GUIDE.md) for step-by-step use of all four apps, or read the
+**What can a reviewer catch in an electronic case report form?** Start with an adverse-event description and inspect suggested coding terms. The other three tools flag possible identifiers in free text, screen participant records for review and trace shifts in laboratory results across visits.
+
+The original evaluation also shows what the software missed. On synthetic data, the native de-identification tool left **91 of 308 held-out identifiers readable**. Human review remains essential. Those figures describe the original native program only.
+
+## Explore the archived examples
+
+**New here?** Start with the [original User Guide](USER_GUIDE.md) for step-by-step use of all four apps, or read the
 [evaluation case study](https://patrickiben.github.io/ecrf-pipeline-apps/evaluation.html) and the [case study](https://patrickiben.github.io/ecrf-pipeline-apps/case-study.html)
 ([`docs/evaluation.html`](docs/evaluation.html), [`docs/case-study.html`](docs/case-study.html)).
 
-Four independent Streamlit programs that run on your own machine, with no network calls, and read the
-**same cut folder** without interfering (Central statistical monitoring reads its own longitudinal demo). They
-also [run in your browser](#run-in-your-browser-no-install) on the bundled synthetic data, with nothing to
-install. Everything bundled is **synthetic**; none of the apps is a validated system.
+These four Streamlit programs run locally without network calls. They can read the same data folder. Central statistical monitoring uses its own longitudinal example. The [original browser build](#run-in-your-browser-no-install) used bundled synthetic data. None of these archived tools has clinical validation.
 
 | App | Reads | Needs | Writes |
 |---|---|---|---|
@@ -63,6 +66,8 @@ numeric-outlier corroborator; without them it runs labeled `[SI]` stand-ins with
 Manual equivalent: `pip install -r requirements.txt && streamlit run <app>.py`.
 
 ## Run in your browser (no install)
+
+The links below redirect to the maintained tools. The setup and limits that follow document the original synthetic-only browser build. For current CSV support and instructions, [open the maintained workspace](https://patrickiben.github.io/biometrics-ai-portfolio/ecrf_pipeline/docs/).
 
 - [Coding QC assist](https://patrickiben.github.io/ecrf-pipeline-apps/app/meddra.html) (`meddra_app.py`)
 - [De-identification review assist](https://patrickiben.github.io/ecrf-pipeline-apps/app/phi.html) (`phi_app.py`)
